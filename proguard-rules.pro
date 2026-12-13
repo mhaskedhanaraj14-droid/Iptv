@@ -1,0 +1,7 @@
+-keep class androidx.media3.ui.PlayerView { <init>(...); }
+-keep class androidx.media3.exoplayer.hls.HlsMediaSource$Factory { <init>(...); }
+-keep class androidx.recyclerview.widget.RecyclerView { <init>(...); }
+-keep class androidx.recyclerview.widget.LinearLayoutManager { <init>(...); }
+-dontwarn org.checkerframework.**
+-dontwarn javax.annotation.**
+-dontwarn com.google.errorprone.annotations.**
